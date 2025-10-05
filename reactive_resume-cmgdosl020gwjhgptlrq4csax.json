@@ -1,0 +1,425 @@
+{
+  "basics": {
+    "url": {
+      "href": "",
+      "label": ""
+    },
+    "name": "Viraj John Pereira",
+    "email": "viraj.pereira@gmail.com",
+    "phone": "+49-15566162366",
+    "picture": {
+      "url": "",
+      "size": 64,
+      "effects": {
+        "border": false,
+        "hidden": false,
+        "grayscale": false
+      },
+      "aspectRatio": 1,
+      "borderRadius": 0
+    },
+    "headline": "",
+    "location": "Auf Der Zeil 10, 56070, Koblenz",
+    "customFields": [
+      {
+        "id": "ibsefn0ge79wlorhp77o8npw",
+        "icon": "envelope",
+        "name": "Linkedin",
+        "value": "https://linkedin.com/in/viraj-pereira-574231105"
+      }
+    ]
+  },
+  "metadata": {
+    "css": {
+      "value": "* {\n\toutline: 1px solid #000;\n\toutline-offset: 4px;\n}",
+      "visible": false
+    },
+    "page": {
+      "format": "a4",
+      "margin": 8,
+      "options": {
+        "breakLine": true,
+        "pageNumbers": true
+      }
+    },
+    "notes": "",
+    "theme": {
+      "text": "#000000",
+      "primary": "#57534e",
+      "background": "#ffffff"
+    },
+    "layout": [
+      [
+        [
+          "profiles",
+          "summary",
+          "skills",
+          "certifications",
+          "education",
+          "experience",
+          "projects",
+          "volunteer",
+          "references"
+        ],
+        [
+          "interests",
+          "awards",
+          "publications",
+          "languages"
+        ]
+      ]
+    ],
+    "template": "rhyhorn",
+    "typography": {
+      "font": {
+        "size": 12,
+        "family": "IBM Plex Sans Arabic",
+        "subset": "latin",
+        "variants": [
+          "regular"
+        ]
+      },
+      "hideIcons": false,
+      "lineHeight": 1.2,
+      "underlineLinks": false
+    }
+  },
+  "sections": {
+    "awards": {
+      "id": "awards",
+      "name": "Achievements",
+      "items": [
+        {
+          "id": "paxwj5f35a1vq81e3mpsh90s",
+          "url": {
+            "href": "",
+            "label": ""
+          },
+          "date": "",
+          "title": "Manager’s choice award with IBM Blue-Points recognition for diligent working",
+          "awarder": "",
+          "summary": "<p></p>",
+          "visible": true
+        },
+        {
+          "id": "y3p9858fo9svo0b8juqj3wzm",
+          "url": {
+            "href": "",
+            "label": ""
+          },
+          "date": "",
+          "title": " IBM’s Super Learner 2020/2019 and Enterprise Design Thinking Practitioner Badges awarded",
+          "awarder": "",
+          "summary": "",
+          "visible": true
+        },
+        {
+          "id": "ehpc4pfb9uzh6ul2qgmya78p",
+          "url": {
+            "href": "",
+            "label": ""
+          },
+          "date": "",
+          "title": "Successfully curated external audit (ISO27001:2013) and achieved zero findings",
+          "awarder": "",
+          "summary": "",
+          "visible": true
+        }
+      ],
+      "columns": 1,
+      "visible": true,
+      "separateLinks": true
+    },
+    "custom": {},
+    "skills": {
+      "id": "skills",
+      "name": "Skills & Competencies",
+      "items": [
+        {
+          "id": "wdofaebs9qykuo9yot4unkk4",
+          "name": "Risk Management / IT Networking / ISO 27001 / Project Management / Service Now / SIEM Splunk / Microsoft 365 / Cloud (AWS, Azure) / Vulnerability Management (Rapid 7, Qualys) / IBM (OpenPages, IEM/TEM, BigFix, SIM, CIRATS, RCSA, ECM) / Zscaler / Access Management / Data analysis (R, Python) / Jira / BCM / Linux shell script / Software Development Lifecycle",
+          "level": 0,
+          "visible": true,
+          "keywords": [],
+          "description": ""
+        }
+      ],
+      "columns": 1,
+      "visible": true,
+      "separateLinks": true
+    },
+    "summary": {
+      "id": "summary",
+      "name": "SUMMARY",
+      "columns": 1,
+      "content": "<p style=\"text-align: left\">Cybersecurity Analyst, thriving to exhibit my abilities to amalgamate analytical, developmental, and managerial skills, that effectively strive for improvement and automation in organizational goals that elevate security posture according to demanding industry standards.</p>",
+      "visible": true,
+      "separateLinks": true
+    },
+    "profiles": {
+      "id": "profiles",
+      "name": "Profiles",
+      "items": [],
+      "columns": 1,
+      "visible": true,
+      "separateLinks": true
+    },
+    "projects": {
+      "id": "projects",
+      "name": "Thesis",
+      "items": [
+        {
+          "id": "r11bb4klduxs9pazzjw2io1r",
+          "url": {
+            "href": "https://drive.google.com/drive/u/1/folders/1CGAdFLH-zqetMs53vrlz5QhbRnt3p--l",
+            "label": ""
+          },
+          "date": "September 2023 -- April 2024",
+          "name": "Improving security of IoT devices",
+          "summary": "<p>Implemented correlation of various cybersecurity governance frameworks in accordance with OT / IoT devices that minimizes the risk by enhancing secure software development practices.</p>",
+          "visible": true,
+          "keywords": [],
+          "description": "SRH Berlin University of Applied Sciences"
+        }
+      ],
+      "columns": 1,
+      "visible": true,
+      "separateLinks": true
+    },
+    "education": {
+      "id": "education",
+      "name": "Education",
+      "items": [
+        {
+          "id": "t3q6h479b8yz37hezkrqzs6y",
+          "url": {
+            "href": "",
+            "label": ""
+          },
+          "area": "Cybersecurity",
+          "date": "April 2022 -- May 2024",
+          "score": "1.9 / 4.0",
+          "summary": "",
+          "visible": true,
+          "studyType": "Masters of Computer Science",
+          "institution": "SRH Berlin University of Applied Sciences"
+        },
+        {
+          "id": "nqdfs5j1rjvq8sgdtt1d8mha",
+          "url": {
+            "href": "",
+            "label": ""
+          },
+          "area": "Electronics Engineering",
+          "date": "July 2013 -- August 2016",
+          "score": "2.63 / 4.0",
+          "summary": "",
+          "visible": true,
+          "studyType": "Bachelors of Engineering",
+          "institution": "University of Mumbai"
+        }
+      ],
+      "columns": 1,
+      "visible": true,
+      "separateLinks": true
+    },
+    "interests": {
+      "id": "interests",
+      "name": "Interests",
+      "items": [],
+      "columns": 1,
+      "visible": true,
+      "separateLinks": true
+    },
+    "languages": {
+      "id": "languages",
+      "name": "Languages",
+      "items": [
+        {
+          "id": "jgma62ijmug9ijk68zt9lx48",
+          "name": "English C1",
+          "level": 5,
+          "visible": true,
+          "description": ""
+        },
+        {
+          "id": "bfm9zvrg4l6ajzxg2ot7rv15",
+          "name": "German  A2",
+          "level": 2,
+          "visible": true,
+          "description": ""
+        }
+      ],
+      "columns": 1,
+      "visible": true,
+      "separateLinks": true
+    },
+    "volunteer": {
+      "id": "volunteer",
+      "name": "Volunteering",
+      "items": [],
+      "columns": 1,
+      "visible": true,
+      "separateLinks": true
+    },
+    "experience": {
+      "id": "experience",
+      "name": "Experience",
+      "items": [
+        {
+          "id": "ih715eht2aq85sko0nv1r7hu",
+          "url": {
+            "href": "https://www.cogitanda.com",
+            "label": ""
+          },
+          "date": "April 2023 -- March 2024",
+          "company": "COGITANDA Dataprotect GmbH",
+          "summary": "<p>Working as a IT Security analyst, Collaborated on solutions for Cyber Insurance underwriting.</p><ul><li><p>Leveraged techniques for email monitoring, anti-malware solutions and other SaaS platforms. </p></li><li><p>Participated in conducting analysis for the organization's Security Operation Center (SOC) certification.</p></li><li><p>Crafted agile methodologies with Supplier Risk Management techniques to minimize the risk and enhance mitigation strategies.</p></li><li><p>Accomplished threat intelligence by achieving 100% incidents being reported.</p></li><li><p>Carried out Business Impact Analysis (BIA) and controlled Governance, Risk management, and Compliance (GRC) activities using Jira Confluence.</p></li><li><p>Co-authored with Cyber Insurance underwriters for the development and supervision of regulatory framework requirements of DORA with brokers and clients.</p></li><li><p>Monitored, prevented, detected and remediated, identified threats on security systems.</p></li></ul>",
+          "visible": true,
+          "location": "Köln, Deutschland",
+          "position": "Working Student - IT Security"
+        },
+        {
+          "id": "w4jllunwldizulgsej8lckvs",
+          "url": {
+            "href": "https://www.superuser.space",
+            "label": ""
+          },
+          "date": "September 2022 -- February 2023",
+          "company": "Superuser OÜ",
+          "summary": "<ul><li><p>Responsible for Documenting ideations for organization to achieve ISO 27001 compliance certification.</p></li><li><p>Procured Endpoint Detection and Response (EDR) and Mobile Device Management (MDM) software.</p></li><li><p>Researched SAST and DAST tools on GitHub.</p></li><li><p>Analyzed international co-working spaces for certification compliance activities.</p></li></ul>",
+          "visible": true,
+          "location": "Tallinn, Estonia (Remote)",
+          "position": "Freelance - IT Security"
+        },
+        {
+          "id": "hfsgqn7whbkn1yepxts27trg",
+          "url": {
+            "href": "https://www.ibm.com/in-en",
+            "label": ""
+          },
+          "date": "February 2018 -- March 2022",
+          "company": "IBM & Kyndryl PVT. LTD.",
+          "summary": "<p>Worked for clients in North America and European region for Compliance and Risk Management while collaborating with the stakeholders</p><ul><li><p>Reviewed system generated reports of health check and investigation of accounts activity for potentially suspicious activity from inception to completion.</p></li><li><p>Conducted compliance review on client servers through SHC (Security Health Check) of servers and facilitated Business Continuity Management (BCM)</p></li><li><p>Executed scans on Linux and Windows servers using shell, Ansible scripts and IBM BigFix</p></li><li><p>Ensured documentations are in-order for regulators to review and Audit identified issues, while maintaining Average Deviation Per Server (ADPS) below 5 and total scanned systems above 98% of the inventory.</p></li><li><p>Managed patch and health check activities on Security Issue Management (SIM) and Compliance, Issue, Risk and APAR Tracking System (CIRATS)</p></li><li><p>Facilitated Risk mitigation, and acceptance documents for Governance, Risk management, and Compliance (GRC) activities using IBM SIM (Security Issue Management) and Service Now.</p></li><li><p>Analyzed deviation data and inventory on IBM OpenPages and Enterprise Compliance Manager (ECM) respectively.</p></li></ul>",
+          "visible": true,
+          "location": "Pune, India",
+          "position": "Lead - Compliance and Risk Analyst"
+        },
+        {
+          "id": "gzzrai5sew0ieorikr8caw0i",
+          "url": {
+            "href": "https://www.securemeters.com",
+            "label": ""
+          },
+          "date": "October 2017 -- January 2018",
+          "company": "Secure Meters",
+          "summary": "<p>Provided services towards Non-R-APDRP AMR Secure DLMS meter services to MAHADISCOM on Meter Data Acquisition Systems (MDAS), maintained customer database, seamlessly rectified network services, and timely delivery of billing to client.</p><ul><li><p>Troubleshooted non-reachable devices.</p></li></ul>",
+          "visible": true,
+          "location": "Mumbai, India",
+          "position": "Field Engineer"
+        },
+        {
+          "id": "pg3mhgitwffzw8tee0yz0kqj",
+          "url": {
+            "href": "https://qinso.in",
+            "label": ""
+          },
+          "date": "June2016 -- February 2017",
+          "company": "Quasar Innovative Solutions",
+          "summary": "<p>Nuclear Power Corporation of India Ltd. (NPCIL), 5KW Central Government of India project. The hands-on project on site achieved an efficiency of more than 90% in its first go and will deliver a performance of more than 75% even after 25 years from the time of deployment. The structure would withstand wind speeds up to 200 km/h, reducing the risk of structure failure for lower winds. Renewable energy research, creation of detailed project report (DPR) and design of charging circuits.</p>",
+          "visible": true,
+          "location": "Mumbai, India",
+          "position": "Intern - Assistant Project Engineer"
+        }
+      ],
+      "columns": 1,
+      "visible": true,
+      "separateLinks": true
+    },
+    "references": {
+      "id": "references",
+      "name": "References",
+      "items": [],
+      "columns": 1,
+      "visible": true,
+      "separateLinks": true
+    },
+    "publications": {
+      "id": "publications",
+      "name": "Publications",
+      "items": [],
+      "columns": 1,
+      "visible": true,
+      "separateLinks": true
+    },
+    "certifications": {
+      "id": "certifications",
+      "name": "Certifications",
+      "items": [
+        {
+          "id": "farhlk1gh22zhivparo63zmp",
+          "url": {
+            "href": "",
+            "label": ""
+          },
+          "date": "",
+          "name": "AWS Essentials ",
+          "issuer": "",
+          "summary": "",
+          "visible": true
+        },
+        {
+          "id": "oa0z5qnxhm6iwvklb21av69l",
+          "url": {
+            "href": "",
+            "label": ""
+          },
+          "date": "",
+          "name": "ISO 27001 - IBM Compliance education learning program",
+          "issuer": "",
+          "summary": "",
+          "visible": true
+        },
+        {
+          "id": "ezgxclkaviz7g8ljrnb5mg0z",
+          "url": {
+            "href": "",
+            "label": ""
+          },
+          "date": "",
+          "name": "CompTIA Security+ course",
+          "issuer": "",
+          "summary": "",
+          "visible": true
+        },
+        {
+          "id": "riicvkjwi102g8mghh9jwrq4",
+          "url": {
+            "href": "",
+            "label": ""
+          },
+          "date": "",
+          "name": "Microsoft Azure Fundamentals",
+          "issuer": "",
+          "summary": "",
+          "visible": true
+        },
+        {
+          "id": "eusb5elplz838ixt4v8r3n49",
+          "url": {
+            "href": "",
+            "label": ""
+          },
+          "date": "",
+          "name": "GDPR & Data Privacy Training",
+          "issuer": "",
+          "summary": "",
+          "visible": true
+        }
+      ],
+      "columns": 1,
+      "visible": true,
+      "separateLinks": true
+    }
+  }
+}
